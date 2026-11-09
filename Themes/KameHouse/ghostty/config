@@ -1,0 +1,54 @@
+# --- Decepticon Theme ---
+
+# Background & Foreground
+window-theme = ghostty
+background = #e9b2b0
+foreground = #7e3835
+cursor-color = #5381d2
+selection-background = #9d4edd
+selection-foreground = #ffffff
+
+# ANSI Colors
+# Black
+#palette = 0 = #0a0a0c
+#palette = 8 = #24242b
+
+# Red (Energon Red)
+#palette = 1 = #ff003c
+#palette = 9 = #ff4d79
+
+# Green (Optional - muted dark green to stay in theme)
+#palette = 2 = #2d6a4f
+#palette = 10 = #52b788
+
+# Yellow (Muted Amber)
+#palette = 3 = #ffb703
+#palette = 11 = #fb8500
+
+# Blue (Cybertron Blue)
+#palette = 4 = #00f5ff
+#palette = 12 = #00b4d8
+
+# Magenta (Decepticon Purple)
+#palette = 5 = #9d4edd
+#palette = 13 = #c8b6ff
+
+# Cyan (Electric Blue)
+#palette = 6 = #00d4ff
+#palette = 14 = #90e0ef
+
+# White
+#palette = 7 = #d1d1e0
+#palette = 15 = #d1d1e0
+
+# --- Visual Polish ---
+# Add a slight transparency to look like a HUD
+background-opacity = 0.92
+background-blur-radius = 20
+
+# Shell integration override to stop apps from hijacking the cursor
+shell-integration-features = no-cursor
+
+# Font settings (Uncomment if you install the font)
+# font-family = "JetBrainsMono Nerd Font"
+font-size = 13
