@@ -1,0 +1,11 @@
+[Unit]
+Description=Bind mount user plasmalogin dotfile to /etc
+
+[Mount]
+What=/home/nmjohnso/ConfFiles/Themes/Ronin/plasmalogin.conf
+Where=/etc/plasmalogin.conf
+Type=none
+Options=bind
+
+[Install]
+WantedBy=local-fs.target

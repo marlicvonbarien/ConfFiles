@@ -1,0 +1,6 @@
+dark_blue = #5B60C8 - backgrounds
+red = #B43A31 = active border
+brown = #4B1D1E = inactive border
+orange = #EB725F = active border 2
+light_blue = #B1E1E0 - foreground
+light_green = #9CAA88 = waybar background
