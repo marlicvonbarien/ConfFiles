@@ -60,9 +60,9 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.cmd("runtime! syntax/markdown.vim")
 
     -- 2. Define clear heading colors
-    vim.api.nvim_set_hl(0, "VimwikiHeader1", { fg = "#FF6B6B", bold = true }) 
-    vim.api.nvim_set_hl(0, "VimwikiHeader2", { fg = "#4DABF7", bold = true }) 
-    vim.api.nvim_set_hl(0, "VimwikiHeader3", { fg = "#51CF66", bold = true }) 
+    vim.api.nvim_set_hl(0, "VimwikiHeader1", { fg = "#b43a31", bold = true }) 
+    vim.api.nvim_set_hl(0, "VimwikiHeader2", { fg = "#4b1d1e", bold = true }) 
+    vim.api.nvim_set_hl(0, "VimwikiHeader3", { fg = "#eb725f", bold = true }) 
 
     -- 3. FORCE INJECTION: Track links only when they sit behind heading markers (#)
     -- and explicitly inject these custom syntax rules into ALL underlying groups.
@@ -70,12 +70,13 @@ vim.api.nvim_create_autocmd("FileType", {
     	vim.cmd([[syntax match VimwikiHeader2LinkText /\%(^##\s\+.*\[\[\)\@<=.\{-}\%(\]\]\)\@=/ containedin=ALL]])
     	vim.cmd([[syntax match VimwikiHeader3LinkText /\%(^###\s\+.*\[\[\)\@<=.\{-}\%(\]\]\)\@=/ containedin=ALL]])
     -- 4. Match the text inside the brackets directly to your header color codes
-    vim.api.nvim_set_hl(0, "VimwikiHeader1LinkText", { fg = "#FF6B6B", bold = true, underline = false })
-    vim.api.nvim_set_hl(0, "VimwikiHeader2LinkText", { fg = "#4DABF7", bold = true, underline = false })
-    vim.api.nvim_set_hl(0, "VimwikiHeader3LinkText", { fg = "#51CF66", bold = true, underline = false })
+    vim.api.nvim_set_hl(0, "VimwikiHeader1LinkText", { fg = "#b43a31", bold = true, underline = false })
+    vim.api.nvim_set_hl(0, "VimwikiHeader2LinkText", { fg = "#4b1b1e", bold = true, underline = false })
+    vim.api.nvim_set_hl(0, "VimwikiHeader3LinkText", { fg = "#eb725f", bold = true, underline = false })
   end,
 })
 vim.opt.termguicolors = true
 
 vim.api.nvim_set_hl(0, "Normal", {fg = "#b1e1e0", bg = "#5b60c8"})
 vim.api.nvim_set_hl(0, "NormalFloat", {fg = "#9caa88", bg = "#4b1d1e"})
+vim.api.nvim_set_hl(0, "Comment", {fg = "#b43a31", bg = "#4b1d1e"})
