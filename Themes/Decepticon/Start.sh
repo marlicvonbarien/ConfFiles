@@ -8,6 +8,7 @@ ln -sfn /home/nmjohnso/ConfFiles/Themes/Decepticon/waybar /home/nmjohnso/.config
 ln -sfn /home/nmjohnso/ConfFiles/Themes/Decepticon/walker /home/nmjohnso/.config/walker
 ln -sf /home/nmjohnso/ConfFiles/Themes/Decepticon/hyprlock.conf /home/nmjohnso/.config/hypr/hyprlock.conf
 ln -sfn /home/nmjohnso/ConfFiles/Themes/Decepticon/ghostty /home/nmjohnso/.config/ghostty
+ln -sfn /home/nmjohnso/ConfFiles/Themes/Decepticon/nvim /home/nmjohnso/.config/nvim
 
 sudo cp -f /home/nmjohnso/ConfFiles/Themes/Decepticon/etc-plasmalogin.conf.mount /etc/systemd/system/etc-plasmalogin.conf.mount
 sudo cp -f /home/nmjohnso/ConfFiles/Themes/Decepticon/plasmalogin.conf /etc/plasmalogin.conf

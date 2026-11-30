@@ -77,6 +77,6 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 vim.opt.termguicolors = true
 
-vim.api.nvim_set_hl(0, "Normal", {fg = "#b1e1e0", bg = "#5b60c8"})
+vim.api.nvim_set_hl(0, "Normal", {fg = "#4F5458", bg = "#5b60c8"})
 vim.api.nvim_set_hl(0, "NormalFloat", {fg = "#9caa88", bg = "#4b1d1e"})
 vim.api.nvim_set_hl(0, "Comment", {fg = "#b43a31", bg = "#4b1d1e"})

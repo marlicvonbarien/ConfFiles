@@ -1,10 +1,10 @@
-# --- Decepticon Theme ---
+# --- ronin Theme ---
 
 # Background & Foreground
 window-theme = ghostty
 background = #5b60c8
 foreground = #b1e1e0
-cursor-color = #5381d2
+cursor-color = #BF2D22
 selection-background = #4b1d1e
 selection-foreground = #b43a31
 
